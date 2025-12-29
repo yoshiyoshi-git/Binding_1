@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Binding_1/Binding_1.vcxproj" Id="d8387a96-284e-4d1f-ba7a-73351c52b841">
+    <Deploy />
+  </Project>
+</Solution>

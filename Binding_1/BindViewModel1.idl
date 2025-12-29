@@ -1,0 +1,10 @@
+namespace Binding_1
+{
+    [bindable]
+    [default_interface]
+    runtimeclass BindViewModel1 : Microsoft.UI.Xaml.Data.INotifyPropertyChanged
+    {
+        BindViewModel1();
+	    String DataText;
+    }
+}

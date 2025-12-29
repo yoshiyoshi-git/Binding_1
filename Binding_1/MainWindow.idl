@@ -1,0 +1,12 @@
+import "BindViewModel1.idl";
+
+namespace Binding_1
+{
+    [default_interface]
+    runtimeclass MainWindow : Microsoft.UI.Xaml.Window
+    {
+        MainWindow();
+        BindViewModel1 bindViewModel1{ get; };
+        BindViewModel1 bindViewModel2{ get; };
+    }
+}
